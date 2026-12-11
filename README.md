@@ -1,8 +1,8 @@
 # Hi, I'm Agu Formenti 👋
 
-Data Scientist Jr. · UCA Rosario · Intern @ ArcelorMittal
+Data Scientist · UCA Rosario · AI Specialist @ Crowe
 
-Data Science student at UCA Rosario (Argentina), building toward a career in ML Engineering & MLOps. Long-term, exploring the intersection with AI/ML security.
+AI Specialist focused on development and deployment of tech solutions. Data Science student at UCA Rosario (Argentina), building toward a career in ML Engineering & MLOps. Long-term, exploring the intersection with AI/ML security.
 Working on ML predictive models, full-stack data apps, and automation pipelines.
 Based in Rosario 🇦🇷, with Madrid 🇪🇸 on the horizon.
 
